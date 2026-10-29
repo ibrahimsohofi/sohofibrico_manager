@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
 import { cva, type VariantProps } from "class-variance-authority";
+import AnimatedLogo from "../AnimatedLogo";
 
 const spinnerVariants = cva(
   "animate-spin rounded-full border-solid border-t-transparent",
@@ -99,17 +100,7 @@ export function PageLoading({ text = "Loading..." }: { text?: string }) {
       <div className="flex flex-col items-center space-y-6">
         {/* Logo Section */}
         <div className="flex flex-col items-center space-y-4">
-          <img
-            src="/jamalbrico-logo.svg"
-            alt="JAMALBRICO"
-            className="h-16 w-auto animate-pulse"
-          />
-          <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-200">
-            JAMALBRICO
-          </h1>
-          <p className="text-sm text-gray-600 dark:text-gray-400">
-            Professional Inventory Management
-          </p>
+          <AnimatedLogo/>
         </div>
 
         {/* Loading Spinner */}
